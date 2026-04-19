@@ -1,3 +1,5 @@
+# pip install plotly
+
 import streamlit as st
 import sqlite3
 import pandas as pd
@@ -118,3 +120,4 @@ else:
     else: st.info("Chưa có dữ liệu.")
 
 st.sidebar.write("🔥 GV: ABCXYZ")
+
