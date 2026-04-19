@@ -119,5 +119,5 @@ else:
             st.plotly_chart(fig2, use_container_width=True)
     else: st.info("Chưa có dữ liệu.")
 
-st.sidebar.write("🔥 GV: ABCXYZ")
+st.sidebar.write("🔥 GV: Thái Bảo")
 
